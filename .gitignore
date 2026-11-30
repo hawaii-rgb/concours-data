@@ -1,2 +1,8 @@
 *.bak.monitor*
 __pycache__/
+
+# 모니터 수집 도구(fetch.py) 로컬 산출물 — 커밋 금지
+#  · .fetch_cache/ : 소스 원문(HTML/hwp/포스터) 스테이징 — 저작권 원문이라 절대 커밋 안 함
+#  · .fetch_state.json : 호스트별 요청 간격·하루 상한·차단 플래그(로컬 상태)
+tools/monitor/.fetch_cache/
+tools/monitor/.fetch_state.json
