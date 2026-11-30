@@ -5711,13 +5711,19 @@
       ]
     },
     {
-      "officialName": "제2회 인천심청국악제 전국판소리 경연대회",
+      "officialName": "제3회 인천심청국악제 전국판소리 경연대회",
       "region": "인천",
       "city": "인천",
       "genres": [
         "판소리"
       ],
-      "levels": [],
+      "levels": [
+        "학생부(유초등부)",
+        "학생부(중고등부)",
+        "신인부",
+        "일반부",
+        "단체부"
+      ],
       "instrumental": false,
       "vocal": true,
       "dance": false,
@@ -5726,25 +5732,25 @@
       "middle": false,
       "high": false,
       "general": false,
-      "month": "12월",
+      "month": "2026-12",
       "applyPeriod": "",
-      "host": "",
-      "round": "제2회",
+      "host": "사단법인 국악진흥회 계양지회, 남도민요판소리보존회, 인천광역시 무형유산고법보존회",
+      "round": "제3회",
       "contact": "",
       "registrationOrder": "",
       "verified": true,
-      "sourceUrl": "https://www.gugaktimes.com/news/article.html?no=79942",
+      "sourceUrl": "https://www.gugaktimes.com/news/article.html?no=84610",
       "seedName": "제2회 인천심청국악제 전국판소리 경연대회",
       "seedUrl": "https://www.gugaktimes.com/news/article.html?no=79942",
       "source": "국악타임즈",
       "details": {
-        "competitionDate": "2025-12-20",
+        "competitionDate": "2026-12-19",
         "dateEnd": "",
-        "dateText": "2025. 12. 20.(토) 오전 9시 (1일)",
+        "dateText": "2026. 12. 19.(토) 오전 9시 (1일)",
         "venue": "인천무형유산전수교육관 2층 풍류관",
-        "applyStart": "2025-11-24",
-        "applyEnd": "2025-12-18",
-        "applyText": "접수기간 2025.11.24 ~ 2025.12.18",
+        "applyStart": "2026-11-27",
+        "applyEnd": "2026-12-17",
+        "applyText": "접수기간 2026.11.27 ~ 2026.12.17 (E-mail/전화/카톡/팩스)",
         "applyMethod": [
           "이메일",
           "전화",
@@ -5779,7 +5785,7 @@
           "notes": "심사기준상 예선점수 최저91~최고99점, 본선점수 최저95~최고99점 규정 명시(당일 단심 진행)"
         },
         "registrationOrder": "신청역순 (학생부, 신인부, 단체부, 일반부 순으로 접수 역순)",
-        "contact": "접수문의 010-3912-9116, 팩스접수 050-4033-9116",
+        "contact": "접수문의 010-3912-9116, 팩스접수 050-4436-9116",
         "confidence": "high",
         "sourceType": "official-image",
         "notes": "판소리 경연대회. 경연곡: 홍보가·춘향가·심청가·수궁가·적벽가 중 자유곡(단체부는 판소리·민요 장르불문). 심사항목 음정30/박자30/발림20/의상및자세20. [언론사(국악신문/타임즈) 워터마크 이미지 미게시 — 저작권. 출처 링크로 대체]"
@@ -5788,7 +5794,7 @@
       "noticeImages": []
     },
     {
-      "officialName": "제28회 창원(경남)전국국악경연대회",
+      "officialName": "제29회 경남전국국악대제전",
       "region": "경남",
       "city": "창원시",
       "genres": [
@@ -5814,25 +5820,25 @@
       "middle": true,
       "high": true,
       "general": true,
-      "month": "2025년 11월",
+      "month": "2026-12",
       "applyPeriod": "2025년 10월 20일(월) ~ 11월 11일(화)",
-      "host": "창원전국국악경연대회 조직위원회",
-      "round": "제28회",
+      "host": "경남전국국악대제전 조직위원회, 경상남도무형유산 총연합회",
+      "round": "제29회",
       "contact": "010-9320-3605, 055-288-3605, sonkh0709@hanmail.net",
       "registrationOrder": "신청역순",
       "verified": true,
-      "sourceUrl": "https://www.woorysory.com/bbs/board.php?bo_table=201&wr_id=8",
+      "sourceUrl": "https://www.gugaktimes.com/news/article.html?no=84603",
       "seedName": "제28회 창원(경남)전국국악경연대회",
       "seedUrl": "https://www.gugaktimes.com/news/article.html?no=79110",
       "source": "원본",
       "details": {
-        "competitionDate": "2025-11-15",
+        "competitionDate": "2026-12-26",
         "dateEnd": "",
-        "dateText": "2025.11.15.(토) 창원 늘푸른전당",
+        "dateText": "2026.12.26.(토) 창원 늘푸른전당",
         "venue": "창원시늘푸른전당 (경남 창원시 의창구 두대로 97)",
-        "applyStart": "2025-10-20",
-        "applyEnd": "2025-11-11",
-        "applyText": "2025.10.20.~11.11. (sonkh0709@hanmail.net)",
+        "applyStart": "2026-11-30",
+        "applyEnd": "2026-12-09",
+        "applyText": "2026.11.30.(월) ~ 12.09.(수) 이메일 신청",
         "applyMethod": [
           "이메일"
         ],
@@ -5865,7 +5871,7 @@
           "notes": "예선은 당일 접수확인·순번표 배정 후 진행"
         },
         "registrationOrder": "신청역순 - 예선 순서는 접수 역순이며, 본선 순서는 본선 진출 순위의 역순",
-        "contact": "손양희국악예술단 010-9320-3605, 055-288-3605",
+        "contact": "손양희국악예술단 055-288-3605, 010-4932-5677, 010-9320-3605",
         "confidence": "high",
         "sourceType": "official-image",
         "notes": "주관 손양희국악예술단 공식홈(woorysory.com) 원본 포스터(워터마크 없음 검증). 성악·기악·연희"
