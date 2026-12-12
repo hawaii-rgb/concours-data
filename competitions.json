@@ -14298,6 +14298,79 @@
       },
       "noticeImages": [],
       "noticeText": ""
+    },
+    {
+      "officialName": "제3회 대한민국 광양국악대제전",
+      "region": "전남",
+      "city": "광양시",
+      "genres": [
+        "판소리"
+      ],
+      "levels": [
+        "초등부",
+        "중등부",
+        "고등부",
+        "신인부",
+        "일반부"
+      ],
+      "instrumental": false,
+      "vocal": true,
+      "dance": false,
+      "percussion": false,
+      "elementary": true,
+      "middle": true,
+      "high": true,
+      "general": true,
+      "month": "2026-12",
+      "applyPeriod": "2026.12.09 ~ 12.19(토) 20:00 도착분 (대회 당일 오전 9시까지 현장접수 가능)",
+      "host": "전라남도광양교육지원청(주최), 대한민국전통국악협회(주관)",
+      "round": "제3회",
+      "contact": "대한민국전통국악협회 061-762-0369, 010-2226-3473, 010-6303-3473",
+      "registrationOrder": "추첨 또는 접수순",
+      "verified": true,
+      "sourceUrl": "https://www.kukak21.com/bbs/board.php?bo_table=news&wr_id=45384",
+      "source": "국악신문",
+      "details": {
+        "competitionDate": "2026-12-20",
+        "dateEnd": "",
+        "dateText": "2026. 12. 20.(일) 광양문화예술회관 대극장 (참가자 8시30분까지 참석)",
+        "venue": "광양문화예술회관 대극장 (전남 광양시 광양읍)",
+        "applyStart": "2026-12-09",
+        "applyEnd": "2026-12-19",
+        "applyText": "2026. 12. 9.(수) ~ 12. 19.(토) 20:00 도착분까지 우편·이메일·전화 접수, 또는 대회 당일 오전 9시까지 현장접수",
+        "applyMethod": [
+          "우편",
+          "이메일",
+          "전화",
+          "현장"
+        ],
+        "recipientEmail": [
+          "300ug@naver.com"
+        ],
+        "mailingAddress": "(57755) 전남 광양시 광양읍 인서중앙길 19 202호",
+        "submitDocs": "참가신청서(본 대회 양식), 사진, 신분증(사본) 또는 학생증(재학증명서) — 당일 필히 지참",
+        "eligibility": {
+          "byLevel": "대한민국 국민 누구나. 학생부(초등부·중등부·고등부), 신인부, 일반부. 부문: 판소리(다섯마당 중 자유곡)",
+          "restrictions": "본 대회 및 타 대회 동일 부문 수상자는 참가 불가(상장 승격이 다른 경우 참가 가능). 부문별 5명 이하면 참가부문 조정 가능"
+        },
+        "entryFee": {
+          "text": "참가비 없음",
+          "amount": 0
+        },
+        "preliminary": {
+          "hasPreliminary": true,
+          "method": "학생부·신인부 단심제, 일반부 예선·본선",
+          "videoSubmission": "",
+          "notes": ""
+        },
+        "registrationOrder": "추첨 또는 접수순",
+        "contact": "대한민국전통국악협회 사무실 061-762-0369, 팩스 061-763-0369, 사무처장 010-2226-3473, 이사 010-6303-3473",
+        "confidence": "high",
+        "sourceType": "kukak21-article+poster",
+        "notes": "광양시장상. 지정고수는 사전 신청. 포스터 제목 표기는 '대한민국 전통 국악대제전'(기사 대회명칭·운영규정은 '대한민국 광양국악대제전'). 제1회 2024-12-21(국악신문 wr_id=39139) → 제3회=2026 정합"
+      },
+      "noticeImages": [],
+      "noticeText": ""
     }
   ],
   "version": 2,
