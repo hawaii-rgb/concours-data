@@ -1,0 +1,40 @@
+name: egress-probe (kukak21 연결 진단 · 수동)
+
+# 목적: GitHub Actions 러너(Azure IP)에서 국악신문 kukak21 에 닿는지 1회 확인.
+#       데이터센터 egress 의 IP 차단 여부만 본다. 데이터는 바꾸지 않는다.
+# 수동 실행 전용(workflow_dispatch). 스케줄 없음.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 러너 egress IP 확인
+        run: |
+          echo "== runner egress IP =="
+          curl -s --max-time 15 https://api.ipify.org || echo "(ipify 실패)"
+          echo
+
+      - name: kukak21 접근 (fetch.py 와 같은 브라우저 UA · ko-KR)
+        run: |
+          UA='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15'
+          URL='https://www.kukak21.com/bbs/board.php?bo_table=news'
+          echo "== 1) 헤더만(리다이렉트 안 따라감) =="
+          curl -s -D - -o /dev/null --max-time 25 -A "$UA" -H 'Accept-Language: ko-KR,ko;q=0.9' "$URL" || echo "(curl 실패)"
+          echo
+          echo "== 2) 리다이렉트 따라가서 본문 받기 =="
+          BODY=$(curl -sL --max-time 30 -A "$UA" -H 'Accept-Language: ko-KR,ko;q=0.9' \
+                 -w '\n==META== final_status=%{http_code} final_url=%{url_effective} redirects=%{num_redirects} size=%{size_download}\n' "$URL") || true
+          echo "$BODY" | tail -c 4000
+          echo
+          echo "== 3) 본문에 '경연대회' 포함 여부 =="
+          if echo "$BODY" | grep -q '경연대회'; then
+            echo "RESULT: kukak21=REACHABLE (경연대회 콘텐츠 확인)"
+          else
+            echo "RESULT: kukak21=NO_CONTENT (차단이거나 콘텐츠 없음 — 위 상태코드 확인)"
+          fi
