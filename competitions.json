@@ -14371,6 +14371,33 @@
       },
       "noticeImages": [],
       "noticeText": ""
+    },
+    {
+      "officialName": "제1회 영동전국판소리경창대회",
+      "region": "충북",
+      "city": "영동군",
+      "host": "국악애숲 예술단(국악愛숲)·천홍영농법인 (공동 주최·주관), 영동전국판소리경창대회 추진위원회",
+      "round": "제1회",
+      "month": "2026-12",
+      "genres": [
+        "판소리"
+      ],
+      "levels": [
+        "어린이부",
+        "어르신부"
+      ],
+      "sourceUrl": "https://www.kukak21.com/bbs/board.php?bo_table=news&wr_id=45399",
+      "details": {
+        "competitionDate": "2026-12-19",
+        "dateText": "2026년 12월 19일(토) 09:00 본선 경연 시작 (시상식 15:00)",
+        "venue": "영동복합문화예술회관",
+        "applyStart": "",
+        "applyEnd": "2026-12-18",
+        "applyText": "2026. 12. 18.(금) 18:00까지 (접수시작일 공고에 없음) · 국악애숲으로 접수",
+        "confidence": "partial"
+      },
+      "noticeImages": [],
+      "noticeText": ""
     }
   ],
   "version": 2,
